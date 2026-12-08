@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T13:09:46.945376+00:00",
+  "updated": "2026-12-08T02:56:55.898048+00:00",
   "club": "Arsenal",
   "season": "2026/27",
   "matches": [
@@ -173,7 +173,7 @@
     },
     {
       "home": "Tottenham Hotspur",
-      "away": "Arsenal",
+      "away": "Arsenal (1-1)",
       "utcDate": "2026-12-06T16:30:00Z",
       "location": "Tottenham Hotspur",
       "status": "CONFIRMED"
