@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T04:05:56.002512+00:00",
+  "updated": "2026-12-10T19:35:12.226572+00:00",
   "club": "Arsenal",
   "season": "2026/27",
   "matches": [
@@ -180,7 +180,7 @@
     },
     {
       "home": "Arsenal",
-      "away": "Real Madrid [CL]",
+      "away": "Real Madrid [CL] (2-4)",
       "utcDate": "2026-12-09T20:00:00Z",
       "location": "Emirates",
       "status": "CONFIRMED"
