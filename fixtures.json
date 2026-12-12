@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T03:18:32.798057+00:00",
+  "updated": "2026-12-12T19:33:11.126680+00:00",
   "club": "Arsenal",
   "season": "2026/27",
   "matches": [
@@ -230,7 +230,7 @@
     {
       "home": "Bradford City FC",
       "away": "Arsenal [FA]",
-      "utcDate": "2027-01-09T15:00:00Z",
+      "utcDate": "2027-01-08T19:45:00Z",
       "location": "",
       "status": "CONFIRMED"
     },
