@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T08:47:15.929937+00:00",
+  "updated": "2026-12-23T16:32:49.532919+00:00",
   "club": "Arsenal",
   "season": "2026/27",
   "matches": [
@@ -272,28 +272,28 @@
     {
       "home": "Arsenal",
       "away": "Liverpool",
-      "utcDate": "2027-02-06T15:00:00Z",
+      "utcDate": "2027-02-07T16:30:00Z",
       "location": "Emirates",
       "status": "CONFIRMED"
     },
     {
       "home": "Ipswich Town",
       "away": "Arsenal",
-      "utcDate": "2027-02-10T20:00:00Z",
+      "utcDate": "2027-02-11T20:00:00Z",
       "location": "Portman Road",
       "status": "CONFIRMED"
     },
     {
       "home": "Arsenal",
       "away": "Fulham",
-      "utcDate": "2027-02-20T15:00:00Z",
+      "utcDate": "2027-02-20T12:30:00Z",
       "location": "Emirates",
       "status": "CONFIRMED"
     },
     {
       "home": "Manchester United",
       "away": "Arsenal",
-      "utcDate": "2027-02-27T15:00:00Z",
+      "utcDate": "2027-02-28T16:30:00Z",
       "location": "Old Trafford",
       "status": "CONFIRMED"
     },
