@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T16:20:44.109943+00:00",
+  "updated": "2026-12-31T22:38:17.314230+00:00",
   "club": "Arsenal",
   "season": "2026/27",
   "matches": [
@@ -208,7 +208,7 @@
     },
     {
       "home": "Fulham",
-      "away": "Arsenal",
+      "away": "Arsenal (1-2)",
       "utcDate": "2026-12-30T19:30:00Z",
       "location": "Craven Cottage",
       "status": "CONFIRMED"
